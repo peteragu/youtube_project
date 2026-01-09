@@ -1,0 +1,183 @@
+.search{
+    height: 65px;
+    width: 100%;
+    border: 1px solid black;
+}
+.shape1{
+    height: 35px;
+    width: 30%;
+    border-radius:35px;
+    border: 1px solid silver;
+    margin-top: 14px;
+    border-right: 1px solid silver;
+    margin-left: 400px;
+} 
+.p1{
+    color: silver;
+    margin-left: 20px; 
+    margin-top: 7px;
+    font-weight: bold;
+}  
+.shape2{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: rgb(233, 233, 233);
+    margin-left: 800px;
+    margin-top: -35px;
+
+}
+.img2_mic{
+    margin-left: 803px;
+    margin-top: -30px;
+}
+.box{
+    
+    margin-left: 340px;
+    margin-top: -42px;
+    position: absolute;
+    background-color: rgb(245, 245, 245);
+    border: 1px solid silver;
+    border-radius: 0px 13px 13px 0px;
+    line-height: 12px;
+    width: 53px;
+}
+.img1{ 
+    margin-top: 5px;
+    position: relative;
+}
+.tube-logo{
+    margin-top: -80px;
+    margin-left: 50px;
+}
+.p2{
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: -80px;
+    margin-left: 170px;
+    position: absolute;
+    font-size: 13px;
+}
+.menu{
+    margin-top: -75px;
+    margin-left: 10px;
+}
+.video{
+    margin-left: 1100px;
+    margin-top: -30px;
+}
+.notification{
+    margin-left: 1150px;
+    margin-top: -40px;
+}
+.mail{
+    height: 35px;
+    width: 35px;
+    background-color: yellowgreen;
+    margin-left: 1230px;
+    margin-top: -40px;
+    border-radius: 50%;
+}
+.p3{
+    color: white;
+    position: absolute;
+    margin-left:13px;
+    margin-top: 10px;
+}
+.outer{
+    height: 1000px;
+    width: 100%;
+    border: 1px solid red;
+    display: flex;
+    gap: 20px;
+}
+.right_side{
+    height: 900px;
+    width: 80%;
+    border: 1px solid black;
+}
+.left_side{
+    height: 900px;
+    width: 20%;
+    border: 1px solid black;
+}
+.lists{
+    overflow: hidden;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    
+    
+}
+.lists li{
+    background-color: rgb(238, 238, 238);
+    float: left;
+    border-radius: 10px;
+    margin-right: 12px;
+    
+    
+}
+li a{
+    color: black;
+    /* border-right: 12px solid white; */
+    text-decoration: none;
+    display: block;
+    font-size: large;
+    padding: 10px 5px;  
+
+}
+#all{
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+}
+.outer_cover{
+    height: 300px;
+    width: 100%;
+    border: 1px solid green;
+    display: flex;
+    gap: 10px;
+}
+.trent{
+    height: 250px;
+    width: 450px;
+    border: 1px solid tomato;
+    border-radius: 15px;
+    margin-top: 40px;
+
+}
+.eng{
+    height: 250px;
+    width: 450px;
+    border-radius: 15px;
+}
+.p4{
+
+}
+.spain{
+    height: 250px;
+    width: 450px;
+    border: 1px solid tomato;
+    border-radius: 15px;
+    margin-top: 40px;
+
+}
+.spanish{
+    height: 250px;
+    width: 450px;
+    border-radius: 15px;
+}
+.p4{
+    position: relative;
+    color: black;
+    margin-top: 0px;
+    margin-left: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}
+.para{
+    position: relative;
+    margin-left: 100px;
+    margin-top: -25px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(107, 107, 107);
+}
